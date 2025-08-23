@@ -23,19 +23,19 @@ Aspiring Business Information Technology professional, currently in the third ye
 - **💊 Dental Clinic Management System (C# WinForms):**  
   A system to manage patient records, appointments, and billing.  
   *Technologies:* C#, SQL, Guna UI Library  
-  [View Project](#)  
+   
 
 - **📚 Library Financial Modeling Project:**  
   Prepared financial statements including revenue, expenses, and cash flow analysis.  
-  [View Project](#)  
+  
 
 - **🛒 Online Store (PHP & MySQL):**  
   Built a shopping cart and order management system with user authentication.  
-  [View Project](#)  
+  
 
 - **📝 Lecture Fortnightly Report System (System Analysis Project):**  
   Designed and analyzed a digital system to replace manual reporting for university lectures.  
-  [View Project](#)  
+   
 
 ---
 
@@ -53,5 +53,5 @@ Aspiring Business Information Technology professional, currently in the third ye
 ---
 
 ## 📫 Connect with Me
-- GitHub: [https://github.com/your-username](https://github.com/your-username)  
-- LinkedIn: [https://www.linkedin.com/in/your-linkedin](#)
+- GitHub: [https://github.com/your-username](https://github.com/JanahTamesh)  
+
