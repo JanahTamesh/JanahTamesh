@@ -53,5 +53,5 @@ Aspiring Business Information Technology professional, currently in the third ye
 ---
 
 ## 📫 Connect with Me
-- GitHub: [https://github.com/your-username](https://github.com/JanahTamesh)  
+- GitHub:(https://github.com/JanahTamesh)  
 
